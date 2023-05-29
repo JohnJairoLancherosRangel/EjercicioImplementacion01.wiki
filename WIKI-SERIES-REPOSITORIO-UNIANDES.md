@@ -1,4 +1,4 @@
-**Dirección de este repositorio: **[JohnJairoLancherosRangel/EjercicioImplementacion01: EjercicioImplementacion01 / Proyecto Series (github.com)](https://github.com/JohnJairoLancherosRangel/EjercicioImplementacion01)
+**Dirección de este repositorio: ** [JohnJairoLancherosRangel/EjercicioImplementacion01 at master (github.com)](https://github.com/JohnJairoLancherosRangel/EjercicioImplementacion01/tree/master)
 
 El Push del Proyecto se realizó desde la branch master, ahí están todos los archivos del proyecto.
 
